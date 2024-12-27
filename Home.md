@@ -27,13 +27,7 @@ Future commercial (obsy-pro) releases will include:
 * Automated processing of exoplanet imaging
 * Automated processing of spectroheliograph captures (Sol'ex)
 
-## Current Status
-Currently working on sub-projects as follows:
-* OBSY - Building user interface, handling for Target searching and selection, setup configuration tables complete. Working on automated calibration as well as scheduling and building oMCP.py and tMCP.py scripts. Testing in my backyard micro-observatory. 
-* [EKOSProcessingScripts](https://github.com/gordtulloch/EKOSProcessingScripts) Scripts to use with EKOS to integrate with OBSY. For example a post-processing script that calibrates images, stores the FITS data files in a repository, and loads summary and image information into the OBSY database. (COMPLETE)
-* [Photometry-Pipeline](https://github.com/gordtulloch/Photometry-Pipeline) Python script for processing of images via differential photometry (STARTED)
-* [MLCloudDetect](https://github.com/gordtulloch/mlCloudDetect) Machine Learning based cloud detection for allsky cameras (COMPLETE)
-* [PythonEkosFiles](https://github.com/gordtulloch/pythonEkosFiles) Python objects for reading and writing Ekos sequence and schedule files (STARTED)
+
 
 
 
