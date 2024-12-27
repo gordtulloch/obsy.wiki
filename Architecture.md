@@ -7,8 +7,8 @@ The two primary components of OBSY are:
 ** The Observatory (oMCP.py) script will manage the dome or roof, allsky camera integration for cloud detection, weather and rain detectors. This code will also park and unpark the scope based on the roof state so the roof can't move unless the scope is parked. 
 ** The Telescope (tMCP.py) will integrate with KStars/EKOS via Dbus to operate the telescope, mount, cameras, focuser, filter wheel, etc. All workloads will be operate via EKOS Scheduler and Sequence XML files. Other post-processing will be done via local Python scripts invoked from within the EKOS Schedules and Sequences.
 
-OBSY-Web will run on Linux/Unix environments native or under Docker, with all development occurring on Ubuntu Desktop. All code is written in Python3 with web infrastructure provided by Django. Celery and Beat used for async and timed task execution with RabbitMQ as a communications channel. RabbitMQ will be used for communications between Obsy nodes however this function may only be used in Obsy Pro.
-
+## Production Environment
+OBSY-Web will run on Linux/Unix environments native or under Docker in Linux and Windows, with all development occurring on Ubuntu Desktop. All code is written in Python3 with web infrastructure provided by Django. Celery and Beat used for async and timed task execution with RabbitMQ as a communications channel. 
 
 All MCP components reside in the repository at https://github.com/gordtulloch/MCP.
 
