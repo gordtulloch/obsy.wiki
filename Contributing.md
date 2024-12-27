@@ -1,4 +1,4 @@
-Current contributions are not being accepted for this project. Given that there will eventually be a commercial product derived from this open source project, contributors will need to enter some form of agreement with the founding contributor as to how any enhancements might be dealt with in that context. If you're interested in contributing create an issue and we can discuss thanks!
+Currently, contributions are not being accepted for this project. Given that there will eventually be a commercial product derived from this open source project, contributors will need to enter some form of agreement with the founding contributor as to how any enhancements might be dealt with in that context. If you're interested in contributing create an issue and we can discuss thanks!
 
 **Other contributors**
 
