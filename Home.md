@@ -1,5 +1,6 @@
 # OBSY Personal Observatory Management System
-![](https://github.com/gordtulloch/obsy/static/images/github-cover.png)
+![](https://github.com/gordtulloch/obsy/raw/master/static/images/github-cover.png)
+
 OBSY is an Open Source observatory management system intended for amateur astronomers who want to automate data collection in their observatories. The system forms a meta layer over the KStars/EKOS imaging and telescope control system, feeding nightly schedules to the EKOS Scheduler and capturing the results. 
 
 NOTE THIS SOFTWARE IS IN ACTIVE DEVELOPMENT AND NO RELEASE CANDIDATE IS AVAILABLE YET.
