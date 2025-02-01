@@ -16,7 +16,7 @@ updating target rise/transit/set times and running the FITS file import routines
     ./manage.py runserver 0.0.0.0:8000
 
 
-    Connect to http://localhost:8000 and enter superuser credentials
+Connect to http://localhost:8000 and enter superuser credentials
 
 ## Update Obsy
 To update Obsy you need to pull the new version from Github.
