@@ -13,4 +13,4 @@ Utility Commands are as follows:
 * sync_repo - clear fitsFile and fitsSequence tables and rebuild them from the repository FITS headers
 * clear_repo - wipe out fitsFile and fitsSequence tables
 * gen_target_daily - Set rise/set/transit times for all targets (too slow to do on the fly for very large target lists)
-* 
+
