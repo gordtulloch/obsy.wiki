@@ -1,4 +1,5 @@
 Required Commands are as follows:
+
 It is a good idea to run these commands at least once to populate tables in Obsy. The following additional commands can be run using the Docker exec function:
 
 * createsuperuser - add a superuser to the user database.
